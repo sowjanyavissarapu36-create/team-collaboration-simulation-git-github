@@ -1,2 +1,8 @@
-# team-collaboration-simulation-git-github
-Learning Git and GitHub through a real-world team collaboration simulation project.
+## Dashboard Module
+
+Developer B is working on the dashboard.
+
+Features:
+- Analytics Charts
+- User Statistics
+- Activity Tracking
